@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/Android-Codes](https://github.com/MarshMeadow/Android-Codes)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # Android Secret Codes
 
 A comprehensive collection of Android secret codes (dialer codes) for accessing hidden menus, device information, and diagnostic tools.
